@@ -1,10 +1,10 @@
 {
-  "prediction_time": "2026-11-29T23:54:09.902820+00:00Z",
-  "input_timestamp": "2026-11-29 23:00:00+00:00",
-  "current_pm25": 37.4,
-  "predicted_next_hour_pm25": 37.76,
-  "aqi_category": "Unhealthy for Sensitive Groups",
-  "color_code": "#ff7e00",
-  "health_advisory": "Members of sensitive groups may experience health effects.",
+  "prediction_time": "2026-11-30T07:35:28.225529+00:00Z",
+  "input_timestamp": "2026-11-30 07:00:00+00:00",
+  "current_pm25": 94.91,
+  "predicted_next_hour_pm25": 86.51,
+  "aqi_category": "Unhealthy",
+  "color_code": "#ff0000",
+  "health_advisory": "Everyone may begin to experience health effects.",
   "champion_model": "Gradient Boosting"
 }
