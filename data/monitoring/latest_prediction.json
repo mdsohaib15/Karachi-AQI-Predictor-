@@ -1,8 +1,8 @@
 {
-  "prediction_time": "2026-12-03T11:10:30.112243+00:00Z",
-  "input_timestamp": "2026-12-03 11:00:00+00:00",
-  "current_pm25": 126.53,
-  "predicted_next_hour_pm25": 76.28,
+  "prediction_time": "2026-12-04T07:41:51.066754+00:00Z",
+  "input_timestamp": "2026-12-04 07:00:00+00:00",
+  "current_pm25": 89.4,
+  "predicted_next_hour_pm25": 85.6,
   "aqi_category": "Unhealthy",
   "color_code": "#ff0000",
   "health_advisory": "Everyone may begin to experience health effects.",
