@@ -1,10 +1,10 @@
 {
-  "prediction_time": "2026-12-08T20:10:48.835038+00:00Z",
-  "input_timestamp": "2026-12-08 20:00:00+00:00",
-  "current_pm25": 37.5,
-  "predicted_next_hour_pm25": 39.99,
-  "aqi_category": "Unhealthy for Sensitive Groups",
-  "color_code": "#ff7e00",
-  "health_advisory": "Members of sensitive groups may experience health effects.",
+  "prediction_time": "2026-12-09T05:26:32.309022+00:00Z",
+  "input_timestamp": "2026-12-09 05:00:00+00:00",
+  "current_pm25": 33.6,
+  "predicted_next_hour_pm25": 32.68,
+  "aqi_category": "Moderate",
+  "color_code": "#f1c40f",
+  "health_advisory": "Air quality is acceptable; moderate health concern for sensitive individuals.",
   "champion_model": "Gradient Boosting"
 }
