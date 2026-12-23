@@ -1,8 +1,8 @@
 {
-  "prediction_time": "2026-12-23T14:47:47.390912+00:00Z",
-  "input_timestamp": "2026-12-23 14:00:00+00:00",
-  "current_pm25": 52.9,
-  "predicted_next_hour_pm25": 51.03,
+  "prediction_time": "2026-12-23T20:31:04.887923+00:00Z",
+  "input_timestamp": "2026-12-23 20:00:00+00:00",
+  "current_pm25": 48.5,
+  "predicted_next_hour_pm25": 47.5,
   "aqi_category": "Unhealthy for Sensitive Groups",
   "color_code": "#ff7e00",
   "health_advisory": "Members of sensitive groups may experience health effects.",
