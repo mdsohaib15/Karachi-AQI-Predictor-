@@ -1,7 +1,7 @@
 {
   "model_name": "Gradient Boosting",
-  "version": "20261227_081954",
-  "saved_at": "2026-12-27T08:19:54.349356Z",
+  "version": "20261228_092620",
+  "saved_at": "2026-12-28T09:26:20.904180Z",
   "metrics": {
     "MAE": 1.4981,
     "RMSE": 2.3943,
