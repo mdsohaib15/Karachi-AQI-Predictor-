@@ -1,8 +1,8 @@
 {
-  "prediction_time": "2026-12-28T16:03:37.448774+00:00Z",
-  "input_timestamp": "2026-12-28 16:00:00+00:00",
-  "current_pm25": 29.0,
-  "predicted_next_hour_pm25": 26.93,
+  "prediction_time": "2026-12-29T00:54:06.397263+00:00Z",
+  "input_timestamp": "2026-12-29 00:00:00+00:00",
+  "current_pm25": 11.6,
+  "predicted_next_hour_pm25": 12.34,
   "aqi_category": "Moderate",
   "color_code": "#f1c40f",
   "health_advisory": "Air quality is acceptable; moderate health concern for sensitive individuals.",
